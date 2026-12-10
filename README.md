@@ -44,7 +44,7 @@ troubleshooting tip.
 
 ### HACS (custom repository)
 
-1. In HACS, open ⋮ → **Custom repositories**.
+1. In HACS (now called Marketplace), open ⋮ → **Custom repositories**.
 2. Add this repository's URL with the type **Dashboard**.
 3. Find **Ioniq 5 Card**, download it, then reload the browser.
 
